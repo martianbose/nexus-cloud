@@ -4,6 +4,7 @@ Modular holding-company and cloud platform prototype inspired by Alphabet/Google
 
 ## Docs
 
+- [System Architecture Diagram](./docs/architecture.md)
 - [Architecture & Diagrams](./docs/architecture.md)
 - [AI Hierarchy Layers](./docs/ai-layers.md)
 - [MIT License](./LICENSE)
